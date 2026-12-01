@@ -1,5 +1,7 @@
 # Advent of Code 2026 in [Velato](https://velato.net)
 
+Just a meme, don't look at the code too closely.
+
 ## Setup
 
 ```bash
