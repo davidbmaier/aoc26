@@ -31,7 +31,7 @@ print [E3]
 while [E3 > 0]
 end while
 
-if [E3 > 0 AND E3 < 5]
+if [(E3 == 0)]
 else
 end if
 ```

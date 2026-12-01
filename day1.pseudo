@@ -1,0 +1,654 @@
+starting note [G#4]
+
+# prepare input variables
+declare [C0, int]
+let [C0, 57]
+declare [D0, int]
+let [D0, 57]
+declare [E0, int]
+let [E0, 55]
+declare [F0, int]
+let [F0, 57]
+declare [G0, int]
+let [G0, 76]
+declare [A0, int]
+let [A0, 78]
+declare [B0, int]
+let [B0, 57]
+declare [C1, int]
+let [C1, 45]
+declare [D1, int]
+let [D1, 43]
+declare [E1, int]
+let [E1, 78]
+declare [F1, int]
+let [F1, 43]
+declare [G1, int]
+let [G1, 76]
+declare [A1, int]
+let [A1, 43]
+declare [B1, int]
+let [B1, 78]
+declare [C2, int]
+let [C2, 57]
+declare [D2, int]
+let [D2, 45]
+declare [E2, int]
+let [E2, 57]
+declare [F2, int]
+let [F2, 76]
+declare [G2, int]
+let [G2, 43]
+declare [A2, int]
+let [A2, 43]
+declare [B2, int]
+let [B2, 76]
+
+# prepare counter variables
+# 43
+declare [C3, int]
+let [C3, 0]
+declare [C6, int]
+let [C6, 43]
+# 45
+declare [D3, int]
+let [D3, 0]
+declare [D6, int]
+let [D6, 45]
+# 55
+declare [E3, int]
+let [E3, 0]
+declare [E6, int]
+let [E6, 55]
+# 57
+declare [F3, int]
+let [F3, 0]
+declare [F6, int]
+let [F6, 57]
+# 76
+declare [G3, int]
+let [G3, 0]
+declare [G6, int]
+let [G6, 76]
+# 78
+declare [A3, int]
+let [A3, 0]
+declare [A6, int]
+let [A6, 78]
+
+
+# count occurrences
+if [(C0 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(C0 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(C0 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(C0 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(C0 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(C0 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(D0 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(D0 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(D0 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(D0 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(D0 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(D0 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(E0 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(E0 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(E0 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(E0 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(E0 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(E0 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(F0 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(F0 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(F0 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(F0 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(F0 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(F0 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(G0 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(G0 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(G0 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(G0 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(G0 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(G0 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(A0 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(A0 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(A0 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(A0 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(A0 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(A0 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(B0 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(B0 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(B0 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(B0 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(B0 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(B0 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(C1 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(C1 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(C1 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(C1 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(C1 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(C1 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(D1 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(D1 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(D1 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(D1 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(D1 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(D1 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(E1 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(E1 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(E1 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(E1 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(E1 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(E1 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(F1 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(F1 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(F1 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(F1 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(F1 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(F1 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(G1 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(G1 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(G1 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(G1 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(G1 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(G1 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(A1 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(A1 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(A1 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(A1 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(A1 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(A1 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(B1 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(B1 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(B1 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(B1 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(B1 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(B1 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(C2 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(C2 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(C2 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(C2 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(C2 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(C2 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(D2 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(D2 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(D2 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(D2 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(D2 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(D2 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(E2 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(E2 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(E2 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(E2 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(E2 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(E2 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(F2 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(F2 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(F2 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(F2 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(F2 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(F2 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(G2 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(G2 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(G2 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(G2 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(G2 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(G2 == A6)]
+    let [A3, (1 + A3)]
+end if
+if [(A2 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(A2 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(A2 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(A2 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(A2 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(A2 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+if [(B2 == C6)]
+    let [C3, (1 + C3)]
+end if
+if [(B2 == D6)]
+    let [D3, (1 + D3)]
+end if
+if [(B2 == E6)]
+    let [E3, (1 + E3)]
+end if
+if [(B2 == F6)]
+    let [F3, (1 + F3)]
+end if
+if [(B2 == G6)]
+    let [G3, (1 + G3)]
+end if
+if [(B2 == A6)]
+    let [A3, (1 + A3)]
+end if
+
+# determine largest three values
+
+declare [C5, int]
+let [C5, 0]
+declare [C#5, int]
+let [C#5, 0]
+
+declare [D5, int]
+let [D5, 0]
+declare [D#5, int]
+let [D#5, 0]
+
+declare [F5, int]
+let [F5, 0]
+declare [F#5, int]
+let [F#5, 0]
+
+if [(C3 > C5)]
+    let [F5, D5]
+    let [F#5, D#5]
+    let [D5, C5]
+    let [D#5, C#5]
+    let [C5, C3]
+    let [C#5, C6]
+else
+    if [(C3 > D5)]
+        let [F5, D5]
+        let [F#5, D#5]
+        let [D5, C3]
+        let [D#5, C6]
+    else
+        if [(C3 > F5)]
+            let [F5, C3]
+            let [F#5, C6]
+        end if
+    end if
+end if
+
+if [(D3 > C5)]
+    let [F5, D5]
+    let [F#5, D#5]
+    let [D5, C5]
+    let [D#5, C#5]
+    let [C5, D3]
+    let [C#5, D6]
+else
+    if [(D3 > D5)]
+        let [F5, D5]
+        let [F#5, D#5]
+        let [D5, D3]
+        let [D#5, D6]
+    else
+        if [(D3 > F5)]
+            let [F5, D3]
+            let [F#5, D6]
+        end if
+    end if
+end if
+
+if [(E3 > C5)]
+    let [F5, D5]
+    let [F#5, D#5]
+    let [D5, C5]
+    let [D#5, C#5]
+    let [C5, E3]
+    let [C#5, E6]
+else
+    if [(E3 > D5)]
+        let [F5, D5]
+        let [F#5, D#5]
+        let [D5, E3]
+        let [D#5, E6]
+    else
+        if [(E3 > F5)]
+            let [F5, E3]
+            let [F#5, E6]
+        end if
+    end if
+end if
+
+if [(F3 > C5)]
+    let [F5, D5]
+    let [F#5, D#5]
+    let [D5, C5]
+    let [D#5, C#5]
+    let [C5, F3]
+    let [C#5, F6]
+else
+    if [(F3 > D5)]
+        let [F5, D5]
+        let [F#5, D#5]
+        let [D5, F3]
+        let [D#5, F6]
+    else
+        if [(F3 > F5)]
+            let [F5, F3]
+            let [F#5, F6]
+        end if
+    end if
+end if
+
+if [(G3 > C5)]
+    let [F5, D5]
+    let [F#5, D#5]
+    let [D5, C5]
+    let [D#5, C#5]
+    let [C5, G3]
+    let [C#5, G6]
+else
+    if [(G3 > D5)]
+        let [F5, D5]
+        let [F#5, D#5]
+        let [D5, G3]
+        let [D#5, G6]
+    else
+        if [(G3 > F5)]
+            let [F5, G3]
+            let [F#5, G6]
+        end if
+    end if
+end if
+
+if [(A3 > C5)]
+    let [F5, D5]
+    let [F#5, D#5]
+    let [D5, C5]
+    let [D#5, C#5]
+    let [C5, A3]
+    let [C#5, A6]
+else
+    if [(A3 > D5)]
+        let [F5, D5]
+        let [F#5, D#5]
+        let [D5, A3]
+        let [D#5, A6]
+    else
+        if [(A3 > F5)]
+            let [F5, A3]
+            let [F#5, A6]
+        end if
+    end if
+end if
+
+# calculate multiple of values
+declare [C6, int]
+let [C6, (C#5 * D#5 * F#5)]
+
+# output
+print [C#5]
+print [' ']
+print ['(']
+print [C5]
+print [')']
+print [' ']
+print ['*']
+print [' ']
+
+print [D#5]
+print [' ']
+print ['(']
+print [D5]
+print [')']
+print [' ']
+print ['*']
+print [' ']
+
+print [F#5]
+print [' ']
+print ['(']
+print [F5]
+print [')']
+print [' ']
+print ['=']
+print [' ']
+
+print [C6]
